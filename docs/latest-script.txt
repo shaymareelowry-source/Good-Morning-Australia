@@ -2,7 +2,7 @@ Good morning Darcy, Spencer and Neve!
 
 Hello everyone!
 
-Today is Saturday, the 5 December.
+Today is Sunday, the 6 December.
 
 Wake up everyone, it’s time to start the day.
 
@@ -14,11 +14,11 @@ Today looks like a nice calm day.
 
 [WEATHER_SOUND]
 
-In Bendigo today, it will be mostly sunny, with a low of 12 degrees and a top of 28 degrees.
+In Bendigo today, it will be rainy, with a low of 14 degrees and a top of 33 degrees.
 
-There is about a 0 percent chance of rain.
+There is about a 55 percent chance of rain.
 
-It might be a hot day, so remember your hat and drink bottle.
+You might need a raincoat today.
 
 
 
@@ -26,17 +26,17 @@ It might be a hot day, so remember your hat and drink bottle.
 
 [LETTER_SOUND]
 
-Today’s letter is A.
+Today’s letter is B.
 
-Can you think of something that starts with the letter A?
+Can you think of something that starts with the letter B?
 
 . . . . . . . . . . . . . . . .
 
 [NUMBER_SOUND]
 
-Today’s number is 19.
+Today’s number is 20.
 
-Can you clap 19 times?
+Can you clap 20 times?
 
 . . . . . . . . .
 
@@ -68,7 +68,7 @@ A bulldozer!
 
 Movement challenge!
 
-Can you stretch up tall like a gum tree?
+Can you hop like a kangaroo ten times?
 
 . . . . . . . . . . . . . . . .
 
@@ -82,7 +82,7 @@ Take a big deep breath in...
 
 . . . . . . . . .
 
-See if you can spot a bird outside today!
+Keep looking for tiny adventures today!
 
 Have a kind and wonderful day.
 
