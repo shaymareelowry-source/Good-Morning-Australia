@@ -1,8 +1,8 @@
-Good morning Darcy, Spencer and Neve!
+Wakey Wakey breakfast crew!
 
 Hello everyone!
 
-Today is Sunday, the 20 December.
+Today is Monday, the 21 December.
 
 Wake up everyone, it’s time to start the day.
 
@@ -14,9 +14,9 @@ Today looks like a nice calm day.
 
 [WEATHER_SOUND]
 
-In Bendigo today, it will be mostly sunny, with a low of 14 degrees and a top of 32 degrees.
+In Bendigo today, it will be cloudy, with a low of 20 degrees and a top of 36 degrees.
 
-There is about a 2 percent chance of rain.
+There is about a 16 percent chance of rain.
 
 It might be a hot day, so remember your hat and drink bottle.
 
@@ -26,27 +26,27 @@ It might be a hot day, so remember your hat and drink bottle.
 
 [LETTER_SOUND]
 
-Today’s letter is P.
+Today’s letter is Q.
 
-Can you think of something that starts with the letter P?
+Can you think of something that starts with the letter Q?
 
 . . . . . . . . . . . . . . . .
 
 [NUMBER_SOUND]
 
-Today’s number is 14.
+Today’s number is 15.
 
-Can you clap 14 times?
+Can you clap 15 times?
 
 . . . . . . . . .
 
 [ANIMAL_SOUND]
 
-Today’s Australian animal is the kangaroo.
+Today’s Australian animal is the kookaburra.
 
 Did you know?
 
-Kangaroos cannot walk backwards very well.
+Kookaburras laugh to talk to other birds.
 
 [AFL_SOUND]
 
@@ -58,11 +58,11 @@ There were no AFL scores from last night.
 
 Now it’s time for today’s .
 
-Why are kangaroos bad at hiding?
+What do you call a sleeping bull?
 
 . . . . . . . . . . . . . . . .
 
-Because they always stand out!
+A bulldozer!
 
 [MOVEMENT_SOUND]
 
