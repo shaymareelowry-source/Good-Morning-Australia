@@ -1,8 +1,8 @@
-Good morning Darcy, Spencer and Neve!
+Wake up Darcy, Spencer and Neve!
 
 Hello everyone!
 
-Today is Thursday, the 31 December.
+Today is Friday, the 1 January.
 
 Wake up everyone, it’s time to start the day.
 
@@ -14,13 +14,15 @@ Today looks like a nice calm day.
 
 [WEATHER_SOUND]
 
-In Bendigo today, it will be cloudy, with a low of 10 degrees and a top of 18 degrees.
+In Bendigo today, it will be cloudy, with a low of 8 degrees and a top of 22 degrees.
 
-There is about a 24 percent chance of rain.
+There is about a 0 percent chance of rain.
 
 It sounds like a good day for comfy clothes.
 
+[FRIDAY_SOUND]
 
+It’s Friday dance party day! Make sure you have a little wiggle today!
 
 . . . . . . . . .
 
@@ -34,19 +36,19 @@ Can you think of something that starts with the letter A?
 
 [NUMBER_SOUND]
 
-Today’s number is 5.
+Today’s number is 1.
 
-Can you clap 5 times?
+Can you clap 1 times?
 
 . . . . . . . . .
 
 [ANIMAL_SOUND]
 
-Today’s Australian animal is the wombat.
+Today’s Australian animal is the kangaroo.
 
 Did you know?
 
-Wombats do cube-shaped poos to stop them rolling away.
+Kangaroos cannot walk backwards very well.
 
 [AFL_SOUND]
 
@@ -82,7 +84,7 @@ Take a big deep breath in...
 
 . . . . . . . . .
 
-Don’t forget to laugh today!
+See if you can spot a bird outside today!
 
 Have a kind and wonderful day.
 

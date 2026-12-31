@@ -14,12 +14,12 @@
 <language>en-au</language>
 
 <item>
-<title>Good Morning Family - 31 December 2026</title>
-<description>Good morning Darcy, Spencer and Neve!
+<title>Good Morning Family - 01 January 2027</title>
+<description>Wake up Darcy, Spencer and Neve!
 
 Hello everyone!
 
-Today is Thursday, the 31 December.
+Today is Friday, the 1 January.
 
 Wake up everyone, it’s time to start the day.
 
@@ -31,13 +31,15 @@ Today looks like a nice calm day.
 
 
 
-In Bendigo today, it will be cloudy, with a low of 10 degrees and a top of 18 degrees.
+In Bendigo today, it will be cloudy, with a low of 8 degrees and a top of 22 degrees.
 
-There is about a 24 percent chance of rain.
+There is about a 0 percent chance of rain.
 
 It sounds like a good day for comfy clothes.
 
 
+
+It’s Friday dance party day! Make sure you have a little wiggle today!
 
 . . . . . . . . .
 
@@ -45,15 +47,13 @@ It sounds like a good day for comfy clothes.
 
 Today’s letter is A.
 
-Can you think of something that starts with the letter A?
+</description>
+<pubDate>Fri, 01 Jan 2027 10:58:44 +1100</pubDate>
 
-. </description>
-<pubDate>Thu, 31 Dec 2026 11:15:05 +1100</pubDate>
-
-<guid>https://shaymareelowry-source.github.io/Good-Morning-Australia/audio/2026-12-31.mp3</guid>
+<guid>https://shaymareelowry-source.github.io/Good-Morning-Australia/audio/2027-01-01.mp3</guid>
 
 <enclosure
-url="https://shaymareelowry-source.github.io/Good-Morning-Australia/audio/2026-12-31.mp3"
+url="https://shaymareelowry-source.github.io/Good-Morning-Australia/audio/2027-01-01.mp3"
 length="1000000"
 type="audio/mpeg"/>
 </item>
