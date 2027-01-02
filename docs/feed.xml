@@ -14,12 +14,12 @@
 <language>en-au</language>
 
 <item>
-<title>Good Morning Family - 01 January 2027</title>
+<title>Good Morning Family - 02 January 2027</title>
 <description>Wake up Darcy, Spencer and Neve!
 
 Hello everyone!
 
-Today is Friday, the 1 January.
+Today is Saturday, the 2 January.
 
 Wake up everyone, it’s time to start the day.
 
@@ -31,7 +31,7 @@ Today looks like a nice calm day.
 
 
 
-In Bendigo today, it will be cloudy, with a low of 8 degrees and a top of 22 degrees.
+In Bendigo today, it will be mostly sunny, with a low of 11 degrees and a top of 26 degrees.
 
 There is about a 0 percent chance of rain.
 
@@ -39,21 +39,21 @@ It sounds like a good day for comfy clothes.
 
 
 
-It’s Friday dance party day! Make sure you have a little wiggle today!
-
 . . . . . . . . .
 
 
 
-Today’s letter is A.
+Today’s letter is B.
 
-</description>
-<pubDate>Fri, 01 Jan 2027 10:58:44 +1100</pubDate>
+Can you think of something that starts with the letter B?
 
-<guid>https://shaymareelowry-source.github.io/Good-Morning-Australia/audio/2027-01-01.mp3</guid>
+. . </description>
+<pubDate>Sat, 02 Jan 2027 11:24:34 +1100</pubDate>
+
+<guid>https://shaymareelowry-source.github.io/Good-Morning-Australia/audio/2027-01-02.mp3</guid>
 
 <enclosure
-url="https://shaymareelowry-source.github.io/Good-Morning-Australia/audio/2027-01-01.mp3"
+url="https://shaymareelowry-source.github.io/Good-Morning-Australia/audio/2027-01-02.mp3"
 length="1000000"
 type="audio/mpeg"/>
 </item>
